@@ -26,7 +26,7 @@ public class Service2Route extends RouteBuilder {
     @Override
     public void configure() throws Exception {
 
-        from("undertow:http://0.0.0.0:7070/service2").routeId("service2").streamCaching()
+        from("undertow:http://0.0.0.0:"+Service2Application.port+"/service2").routeId("service2").streamCaching()
                 .log(" Service2 request: ${body}")
                 .bean(MyCustomService.class, "doLog()")
                 .delay(simple("${random(1000,2000)}"))
