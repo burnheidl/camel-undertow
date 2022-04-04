@@ -1,0 +1,4 @@
+-javaagent:C:/workspaces/tickets/ONE-72570/camel-undertow/opentelemetry-javaagent.jar
+-Dotel.traces.exporter=jaeger
+-Dotel.service.name=bla
+-Dotel.exporter.jaeger.endpoint=http://localhost:14250
