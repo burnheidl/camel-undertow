@@ -7,8 +7,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class Service2Application {
 
-    private String[] springArgs;
-
     /**
      * A main method to start this application.
      */
@@ -19,11 +17,10 @@ public class Service2Application {
     }
 
     public void configure(String config) {
-        springArgs = new String[0];
     }
 
     public void run() {
-        SpringApplication.run(Service2Application.class, springArgs);
+        SpringApplication.run(Service2Application.class);
 
     }
 }
