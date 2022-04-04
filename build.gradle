@@ -1,0 +1,19 @@
+apply plugin: 'eclipse'
+apply plugin: 'idea'
+apply plugin: 'java'
+apply plugin: 'maven-publish'
+
+repositories {
+    maven { url repositoryBaseURL + '/testautomation-ext-local' }
+    maven { url repositoryBaseURL + '/jcenter' }
+}
+
+dependencies {
+	implementation "com.google.guava:guava:28.2-jre"
+	implementation "org.apache.camel:camel-core:${camelVersion}"
+	implementation "org.apache.camel:camel-spring:${camelVersion}"
+	implementation "org.apache.camel:camel-undertow:${camelVersion}"
+	implementation "org.apache.camel:camel-http-common:${camelVersion}"
+	
+	
+}
